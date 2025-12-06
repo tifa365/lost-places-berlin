@@ -1,0 +1,778 @@
+[
+    {
+        "id": 1,
+        "name": "Schloss Dammsmühle",
+        "lat": 52.6938219,
+        "lon": 13.407585,
+        "description": "Ehemaliges Jagd- und Gesellschaftsschloss bei Mühlenbeck, später DDR-Gästehaus, heute teilsaniert mit viel Rest-Patina im Park.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Schloss_Dammsm%C3%BChle"
+    },
+    {
+        "id": 2,
+        "name": "Wernerbad",
+        "lat": 52.5187279,
+        "lon": 13.608799,
+        "description": "Stillgelegtes Freibad in Berlin-Kaulsdorf mit leeren Becken und überwucherten Umkleiden.",
+        "wikipedia": null
+    },
+    {
+        "id": 3,
+        "name": "Heeresbekleidungsamt Bernau",
+        "lat": 52.6812216,
+        "lon": 13.6061382,
+        "description": "Gigantischer Wehrmachts- und Sowjet-Kasernen- und Depotkomplex mit weitgehend leerstehenden Backstein- und Lagerbauten.",
+        "wikipedia": null
+    },
+    {
+        "id": 4,
+        "name": "Funkhaus Grünau",
+        "lat": 52.410548,
+        "lon": 13.5993522,
+        "description": "Ehemaliger Rundfunksender an der Dahme mit leerstehenden Studio- und Technikgebäuden.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Rundfunksender_Berlin-Gr%C3%BCnau"
+    },
+    {
+        "id": 5,
+        "name": "Flughafen Berlin-Tempelhof",
+        "lat": 52.4787029,
+        "lon": 13.3952522,
+        "description": "Monumentaler Ex-Flughafen mit riesigem Vorfeld, Hangars und Terminal, heute Park- und Eventareal.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Flughafen_Berlin-Tempelhof"
+    },
+    {
+        "id": 6,
+        "name": "Flugplatz Sperenberg",
+        "lat": 52.1402772,
+        "lon": 13.3048779,
+        "description": "Ehemaliger sowjetischer Militärflugplatz mit langer Startbahn, Sheltern und Kasernen im Kiefernwald.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Flugplatz_Sperenberg"
+    },
+    {
+        "id": 7,
+        "name": "Kummersdorf-Gut (Heeresversuchsanstalt)",
+        "lat": 52.0990715,
+        "lon": 13.3657265,
+        "description": "Historischer Waffen- und Raketenversuchsplatz von Reichswehr und Wehrmacht mit verstreuten Ruinen im Wald.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Kummersdorf-Gut"
+    },
+    {
+        "id": 8,
+        "name": "Richter-Villa (forgotten farmhouse)",
+        "lat": 52.1340198,
+        "lon": 13.368068,
+        "description": "Abgelegenes, verfallendes Wohnhaus bei Kummersdorf mit überwuchertem Garten und Geisterhaus-Flair.",
+        "wikipedia": null
+    },
+    {
+        "id": 9,
+        "name": "Fighting City (Übungsstadt im Schanzenwald)",
+        "lat": 52.5210814,
+        "lon": 13.2295132,
+        "description": "Künstliche Häuserruinen im Schanzenwald, früher britisches und polizeiliches Häuserkampf-Übungsgelände.",
+        "wikipedia": null
+    },
+    {
+        "id": 10,
+        "name": "Kernkraftwerk Rheinsberg",
+        "lat": 53.1467189,
+        "lon": 12.9902601,
+        "description": "Erstes DDR-Kernkraftwerk am See, stillgelegt und im Rückbau, mit markantem Reaktorgebäude.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Kernkraftwerk_Rheinsberg"
+    },
+    {
+        "id": 11,
+        "name": "Flugzeughallen Karlshorst",
+        "lat": 52.483022,
+        "lon": 13.5419583,
+        "description": "Reste der frühen Flugplatznutzung in Karlshorst mit verbliebenen Hallen- und Fundamentstrukturen.",
+        "wikipedia": null
+    },
+    {
+        "id": 12,
+        "name": "Königin-Elisabeth-Hospital",
+        "lat": 52.4720961,
+        "lon": 13.5159409,
+        "description": "Historischer Klinikkomplex in Herzberge mit gealterten Pavillons und laufendem Klinikbetrieb.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Evangelisches_Krankenhaus_K%C3%B6nigin_Elisabeth_Herzberge"
+    },
+    {
+        "id": 13,
+        "name": "Flugplatz Johannisthal",
+        "lat": 52.4428271,
+        "lon": 13.5128832,
+        "description": "Einer der ersten Motorflugplätze Deutschlands, heute Landschaftspark mit Luftfahrt-Relikten.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Flugplatz_Johannisthal-Adlershof"
+    },
+    {
+        "id": 14,
+        "name": "Ehemalige Flüchtlingsunterkünfte Hohenschönhausen",
+        "lat": 52.5492316,
+        "lon": 13.5100937,
+        "description": "Provisorische Container- und Heim-Anlage aus den 2010ern, nach Schließung teilweise leerstehend.",
+        "wikipedia": null
+    },
+    {
+        "id": 15,
+        "name": "Flugplatz Rangsdorf",
+        "lat": 52.282826,
+        "lon": 13.4291983,
+        "description": "Historischer Flugplatz südlich Berlins, u. a. mit Bezug zum Attentat vom 20. Juli 1944.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Flugplatz_Rangsdorf"
+    },
+    {
+        "id": 16,
+        "name": "Beelitz-Heilstätten",
+        "lat": 52.25876744267325,
+        "lon": 12.929577827453613,
+        "description": "Monumentaler Lungenheilstätten- und Klinikkomplex im Wald, teils saniert, teils spektakulär verfallen.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Beelitz-Heilst%C3%A4tten"
+    },
+    {
+        "id": 17,
+        "name": "Flugplatz Oranienburg",
+        "lat": 52.738266438669115,
+        "lon": 13.219084739685059,
+        "description": "Ehemaliger Heinkel-Werksflugplatz und sowjetischer Stützpunkt mit verbliebenen Rollbahnen und Bunkern.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Flugplatz_Oranienburg"
+    },
+    {
+        "id": 18,
+        "name": "Panzerkaserne Bernau",
+        "lat": 52.66704631137371,
+        "lon": 13.57762098312378,
+        "description": "Großer sowjetischer Kasernenstandort mit Plattenbauten, Garagen und verfallenden Infrastrukturresten.",
+        "wikipedia": null
+    },
+    {
+        "id": 19,
+        "name": "Garnison Vogelsang (Militärstadt)",
+        "lat": 53.05958046317886,
+        "lon": 13.366842269897461,
+        "description": "Ehemalige sowjetische Garnisonsstadt im Wald mit leerstehenden Wohnblocks, Kasernen und Bunkern.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Truppen%C3%BCbungsplatz_Vogelsang"
+    },
+    {
+        "id": 20,
+        "name": "Heilstätte Grabowsee",
+        "lat": 52.7862183758367,
+        "lon": 13.293564319610596,
+        "description": "Ehemalige Lungenheilstätte am See, heute stark verwitterte Pavillons und Gelände mit Kultur- und Filmnutzung.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Sanatorium_Grabowsee"
+    },
+    {
+        "id": 21,
+        "name": "Kasernengelände Krampnitz",
+        "lat": 52.4609255699621,
+        "lon": 13.047595024108887,
+        "description": "Ehemalige Wehrmachts- und sowjetische Panzerkaserne bei Potsdam, lange Filmkulisse, jetzt im Umbau.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Krampnitz"
+    },
+    {
+        "id": 22,
+        "name": "Bärenquell-Brauerei",
+        "lat": 52.45980117356528,
+        "lon": 13.506097197532654,
+        "description": "Stillgelegte Großbrauerei in Niederschöneweide, nach langem Leerstand im Umbau zum Kultur- und Gewerbestandort.",
+        "wikipedia": "https://de.wikipedia.org/wiki/B%C3%A4renquell-Brauerei"
+    },
+    {
+        "id": 23,
+        "name": "Olympisches Dorf 1936 (Elstal)",
+        "lat": 52.53679511128404,
+        "lon": 13.010730743408203,
+        "description": "Ehemaliges Olympisches Dorf der Spiele 1936, später Kaserne, heute teilsaniertes Zeitkapsel-Areal.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Olympisches_Dorf"
+    },
+    {
+        "id": 24,
+        "name": "Irakische Botschaft der DDR (Pankow)",
+        "lat": 52.57562947673245,
+        "lon": 13.394694328308105,
+        "description": "Verwaistes DDR-Diplomatengebäude, stark verwüstet, lange ikonischer Lost Place mit Akten- und Möbelfunden.",
+        "wikipedia": null
+    },
+    {
+        "id": 25,
+        "name": "Siemensbahn (S-Bahnhof Wernerwerk)",
+        "lat": 52.53409333288127,
+        "lon": 13.276097774505615,
+        "description": "Seit 1980 stillgelegte S-Bahn-Strecke in Siemensstadt mit überwucherten Hochbahntrassen und Bahnhöfen.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Siemensbahn"
+    },
+    {
+        "id": 26,
+        "name": "Waldstadt Wünsdorf",
+        "lat": 52.163969008783226,
+        "lon": 13.484559059143066,
+        "description": "Ehemalige Garnisons- und „verbotene“ sowjetische Stadt mit Kasernen, Bunkern und Geisterstadt-Flair.",
+        "wikipedia": "https://de.wikipedia.org/wiki/W%C3%BCnsdorf"
+    },
+    {
+        "id": 27,
+        "name": "Kinderkrankenhaus Weißensee",
+        "lat": 52.55413082870177,
+        "lon": 13.483132123947144,
+        "description": "Aufgegebenes Säuglings- und Kinderkrankenhaus mit stark verfallenen Pavillons an der Hansastraße.",
+        "wikipedia": null
+    },
+    {
+        "id": 28,
+        "name": "Güterbahnhof Pankow",
+        "lat": 52.57842323364567,
+        "lon": 13.431215286254883,
+        "description": "Ehemaliger Güterbahnhof mit Gleisfeldern, Lagerhallen und Brachflächen im Norden Berlins.",
+        "wikipedia": null
+    },
+    {
+        "id": 29,
+        "name": "Lager Koralle",
+        "lat": 52.738889,
+        "lon": 13.574167,
+        "description": "Ehemalige geheime Funk- und Kommandostelle der Kriegsmarine mit überwucherten Bunkern im Wald.",
+        "wikipedia": null
+    },
+    {
+        "id": 30,
+        "name": "Teufelsberg (Abhörstation)",
+        "lat": 52.49794269601956,
+        "lon": 13.240499496459961,
+        "description": "Trümmerberg mit Ruinen der US-Abhörstation und ikonischen Radomen im Grunewald.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Teufelsberg_(Berlin)"
+    },
+    {
+        "id": 31,
+        "name": "Papierfabrik Wolfswinkel",
+        "lat": 52.840809215674724,
+        "lon": 13.760756850242615,
+        "description": "Stillgelegte Papierfabrik bei Finowfurt mit Hallen, Silos und Schornsteinen im Wald.",
+        "wikipedia": null
+    },
+    {
+        "id": 32,
+        "name": "Museumspark Rüdersdorf (Kalk- und Chemiewerk)",
+        "lat": 52.484171912119976,
+        "lon": 13.789488673210144,
+        "description": "Historisches Kalk- und Industrieareal mit Brennöfen, Fördertürmen und Ruinen, teils Museumspark.",
+        "wikipedia": "https://de.wikipedia.org/wiki/R%C3%BCdersdorf_bei_Berlin"
+    },
+    {
+        "id": 33,
+        "name": "Waldhaus Buch / Heimstätte für Brustkranke",
+        "lat": 52.638021129360965,
+        "lon": 13.504994809627533,
+        "description": "Ehemalige Heilstätte und Pflegeeinrichtung im Wald bei Berlin-Buch, seit den 1990ern leerstehend.",
+        "wikipedia": null
+    },
+    {
+        "id": 34,
+        "name": "Bierpinsel",
+        "lat": 52.4614443,
+        "lon": 13.324749,
+        "description": "Futuristischer Gastroturm der 1970er in Steglitz, lange leerstehend, jetzt Denkmalschutz und Umnutzung.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Bierpinsel"
+    },
+    {
+        "id": 35,
+        "name": "Heilstätten Hohenlychen",
+        "lat": 53.20248529614478,
+        "lon": 13.324549198150635,
+        "description": "Ehemaliger Sanatoriums- und Klinikkomplex bei Lychen mit leerstehenden Pavillons im Wald.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Hohenlychen"
+    },
+    {
+        "id": 36,
+        "name": "Luna-Lager-Bunker (Schönholzer Heide)",
+        "lat": 52.5747394794406,
+        "lon": 13.384485840797426,
+        "description": "Überwucherte Reste eines Zwangsarbeitslagers und Bunkersystems in der Schönholzer Heide.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Sch%C3%B6nholzer_Heide"
+    },
+    {
+        "id": 37,
+        "name": "Schwimmhalle Pankow",
+        "lat": 52.57441998882669,
+        "lon": 13.413984775543213,
+        "description": "Stillgelegte Schwimmhalle mit leerem Becken und stark gealterter Technik.",
+        "wikipedia": null
+    },
+    {
+        "id": 38,
+        "name": "Elisabeth-Sanatorium Güterfelde",
+        "lat": 52.376136254281086,
+        "lon": 13.166749477386476,
+        "description": "Aufgegebenes Kur- und Klinikensemble bei Stahnsdorf, großer leerstehender Gebäudekomplex.",
+        "wikipedia": null
+    },
+    {
+        "id": 39,
+        "name": "VEB Berliner Metallhütten und Halbzeugwerk",
+        "lat": 52.4572908,
+        "lon": 13.5149431,
+        "description": "Ehemaliges Metallhütten- und Walzwerk in Oberschöneweide mit teils brachliegenden Hallen.",
+        "wikipedia": null
+    },
+    {
+        "id": 40,
+        "name": "Flugplatz Schönwalde",
+        "lat": 52.6239849,
+        "lon": 13.1542182,
+        "description": "Ehemaliger Flugplatz bei Schönwalde mit Resten von Rollbahnen und Hallen im Wald.",
+        "wikipedia": null
+    },
+    {
+        "id": 41,
+        "name": "Sporthotel Hohenschönhausen",
+        "lat": 52.5372258,
+        "lon": 13.4746563,
+        "description": "Ehemalige DDR-Leistungssport-Unterkunft und Hotel, nach Schließung teilweise leer bzw. im Umbau.",
+        "wikipedia": null
+    },
+    {
+        "id": 42,
+        "name": "Kasino Kladow",
+        "lat": 52.45655555555556,
+        "lon": 13.158333333333303,
+        "description": "Ehemaliges Offizierskasino bzw. Freizeitgebäude am Havelufer in Kladow.",
+        "wikipedia": null
+    },
+    {
+        "id": 43,
+        "name": "Jüterbog – Neues Lager",
+        "lat": 52.003853,
+        "lon": 13.021245,
+        "description": "Großes Kasernen- und Wohnlager des Truppenübungsplatzes Jüterbog mit leerstehenden Blöcken.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Truppen%C3%BCbungsplatz_J%C3%BCterbog"
+    },
+    {
+        "id": 44,
+        "name": "Flugplatz Jüterbog – Altes Lager",
+        "lat": 51.9965608,
+        "lon": 12.9742956,
+        "description": "Historischer Militärflugplatz mit Shelteranlagen, Rollbahnen und teils genutzten, teils ruinösen Hallen.",
+        "wikipedia": null
+    },
+    {
+        "id": 45,
+        "name": "Jüterbog – Altes Lager (Kasernenstadt)",
+        "lat": 52.0058159,
+        "lon": 13.0153065,
+        "description": "Ehemalige Garnisons- und Wohnsiedlung mit Backsteinkasernen, Plattenbauten und Panzergaragen.",
+        "wikipedia": null
+    },
+    {
+        "id": 46,
+        "name": "Forst Zinna (Truppenübungsplatz)",
+        "lat": 52.0544406,
+        "lon": 13.116455,
+        "description": "Weitläufiges ehemaliges Schieß- und Übungsgebiet mit Bunkern und Übungsdörfern im Wald.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Forst_Zinna"
+    },
+    {
+        "id": 47,
+        "name": "Die Wiesenburg",
+        "lat": 52.54532,
+        "lon": 13.37476,
+        "description": "Ehemalige Obdachlosen- und Fürsorgeanstalt, heute Kultur- und Wohnort mit viel historischer Patina.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Wiesenburg_(Berlin)"
+    },
+    {
+        "id": 48,
+        "name": "Berliner Mauer (Segment Nordbahnhof)",
+        "lat": 52.5718311,
+        "lon": 13.3818025,
+        "description": "Bereich mit Resten der Berliner Mauer und Grenzinfrastruktur im nördlichen Stadtgebiet.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Berliner_Mauer"
+    },
+    {
+        "id": 49,
+        "name": "Ardy-Fertiggerichte-Fabrik",
+        "lat": 52.5613963,
+        "lon": 13.3784243,
+        "description": "Ehemalige Fabrik für Fertiggerichte im Gewerbegebiet mit leerstehendem Hallen- und Verwaltungsbau.",
+        "wikipedia": null
+    },
+    {
+        "id": 50,
+        "name": "VEB Kraftfuttermischwerk Fürstenberg/Havel",
+        "lat": 53.1850562,
+        "lon": 13.1371972,
+        "description": "Stillgelegtes DDR-Kraftfutterwerk mit Silos, Förderanlagen und Hallen am Stadtrand.",
+        "wikipedia": null
+    },
+    {
+        "id": 51,
+        "name": "Lenin-Denkmal & Haus der Offiziere (Fürstenberg/Havel)",
+        "lat": 53.181701,
+        "lon": 13.1263627,
+        "description": "Großer sowjetischer Offiziersklub mit Lenin-Statue und weitgehend ungenutztem Saalbau.",
+        "wikipedia": null
+    },
+    {
+        "id": 52,
+        "name": "Flugplatz Brand / Sonderwaffenlager Brand",
+        "lat": 52.0305476,
+        "lon": 13.7578914,
+        "description": "Ehemaliger Militärflugplatz mit ehemaligem Lager für nukleare Gefechtsköpfe nahe Tropical Islands.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Sonderwaffenlager_Brand"
+    },
+    {
+        "id": 53,
+        "name": "Honecker-Bunker (Bunker der DDR-Regierung bei Prenden)",
+        "lat": 52.7804414,
+        "lon": 13.5423708,
+        "description": "Mehrstöckiger unterirdischer Führungsbunker der DDR-Staats- und Parteiführung.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Bunker_der_DDR-Regierung_(Prenden)"
+    },
+    {
+        "id": 54,
+        "name": "Bethanienturm",
+        "lat": 52.5527658,
+        "lon": 13.4490528,
+        "description": "Markanter Turm der ehemaligen Diakonissenanstalt in Lichtenberg mit historischer Bausubstanz.",
+        "wikipedia": null
+    },
+    {
+        "id": 55,
+        "name": "Regierungskrankenhaus der DDR (Berlin-Buch)",
+        "lat": 52.6414669,
+        "lon": 13.4797625,
+        "description": "Ehemalige Spezialklinik für DDR-Führungskader, heute teils genutzt, teils verwaist.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Regierungskrankenhaus_der_DDR"
+    },
+    {
+        "id": 56,
+        "name": "Stasi-Krankenhaus Berlin-Buch",
+        "lat": 52.638101,
+        "lon": 13.476855,
+        "description": "Ehemalige Klinik des MfS mit leerstehenden Pavillons und Funktionsbauten in Buch.",
+        "wikipedia": null
+    },
+    {
+        "id": 57,
+        "name": "Delphi Stummfilmkino",
+        "lat": 52.551896,
+        "lon": 13.431215,
+        "description": "Ehemaliges Stummfilmkino im Hinterhof von Weißensee, heute wieder als Eventort genutzt.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Delphi_(Kino)"
+    },
+    {
+        "id": 58,
+        "name": "Liesenbrücken",
+        "lat": 52.5403741,
+        "lon": 13.3796118,
+        "description": "Stillgelegte Eisenbahnbrücken über die Liesenstraße inmitten von Mauer- und Bahnrelikten.",
+        "wikipedia": null
+    },
+    {
+        "id": 59,
+        "name": "Institut für Hygiene (FU Berlin)",
+        "lat": 52.4378372,
+        "lon": 13.3173634,
+        "description": "Leerstehender Labor- und Institutsbau neben dem Mäusebunker auf dem FU-Campus in Lichterfelde.",
+        "wikipedia": null
+    },
+    {
+        "id": 60,
+        "name": "Mäusebunker (Zentrales Tierlabor der FU Berlin)",
+        "lat": 52.4367777,
+        "lon": 13.3162545,
+        "description": "Brutalistischer Tierlaborbau der 1970er mit markanter Zahnfassade, lange leerstehend.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Tierexperimentelle_Einrichtung_der_Freien_Universit%C3%A4t_Berlin"
+    },
+    {
+        "id": 61,
+        "name": "Schöneberger Gasometer",
+        "lat": 52.4814115,
+        "lon": 13.3572364,
+        "description": "Stählerner Gasbehälter am ehemaligen Gaswerk in Schöneberg, weithin sichtbare Industrieruine.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Gasometer_Sch%C3%B6neberg"
+    },
+    {
+        "id": 62,
+        "name": "Strandbad Tegel",
+        "lat": 52.5778112,
+        "lon": 13.2452309,
+        "description": "Historisches Strandbad am Tegeler See mit teils gealterter und zeitweise geschlossener Infrastruktur.",
+        "wikipedia": null
+    },
+    {
+        "id": 63,
+        "name": "Stasi-Abhörstation (\"Stasi spy station\")",
+        "lat": 52.7450403,
+        "lon": 12.3498726,
+        "description": "Ehemalige Funk- bzw. Abhörstation in Brandenburg mit Technik- und Gebäuderesten im Wald.",
+        "wikipedia": null
+    },
+    {
+        "id": 64,
+        "name": "Flughafen Berlin-Tegel (TXL)",
+        "lat": 52.5555733,
+        "lon": 13.2912545,
+        "description": "Ehemaliger Hauptstadtflughafen mit charakteristischem Sechseck-Terminal, seit 2020 außer Betrieb.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Flughafen_Berlin-Tegel"
+    },
+    {
+        "id": 65,
+        "name": "West-Berliner Lenin (Lenin-Relief)",
+        "lat": 52.46109,
+        "lon": 13.45789,
+        "description": "Versetztes Lenin-Relief mit politischem Erinnerungswert, heute kuriose Freiluft-Skulptur.",
+        "wikipedia": null
+    },
+    {
+        "id": 66,
+        "name": "MS Dr. Ingrid Wengler",
+        "lat": 52.4975451,
+        "lon": 13.456082,
+        "description": "Verfallendes Ausflugsschiff, das jahrelang als Wrack an der Spree lag und Urbex-Ziel war.",
+        "wikipedia": null
+    },
+    {
+        "id": 67,
+        "name": "Stasi-Hotel Fürstenberg/Havel",
+        "lat": 53.104806,
+        "lon": 13.53225,
+        "description": "Ehemaliges Ferien- und Schulungshotel des MfS, großer Plattenbau im Wald mit leerstehenden Zimmerfluren.",
+        "wikipedia": null
+    },
+    {
+        "id": 68,
+        "name": "Tank- und Schmierstofflager Niederlehme (TSL 44)",
+        "lat": 52.328319,
+        "lon": 13.6639415,
+        "description": "Weitläufiges ehemaliges Treib- und Schmierstofflager der NVA mit Tanks und Rohrbrücken.",
+        "wikipedia": null
+    },
+    {
+        "id": 69,
+        "name": "Underberg-Werke (Berlin-Spandau)",
+        "lat": 52.6274134,
+        "lon": 13.2240848,
+        "description": "Standort der Firma Underberg im Nordwesten Berlins mit industriell geprägtem Werksgelände.",
+        "wikipedia": null
+    },
+    {
+        "id": 70,
+        "name": "Tetra Pak Werk",
+        "lat": 52.6264886,
+        "lon": 13.2239459,
+        "description": "Verpackungswerk von Tetra Pak mit großem Hallen- und Logistikkomplex.",
+        "wikipedia": null
+    },
+    {
+        "id": 71,
+        "name": "Blackland (ehemaliger Club)",
+        "lat": 52.5395626,
+        "lon": 13.4361739,
+        "description": "Rock-/Metalclub in einem Gewerbebau, mal aktiv, mal im Halbschlaf – Grenzfall zum Lost Place.",
+        "wikipedia": null
+    },
+    {
+        "id": 72,
+        "name": "Kraftwerk Vogelsang",
+        "lat": 52.1678277,
+        "lon": 14.7009826,
+        "description": "Stillgelegtes Braunkohlekraftwerk mit Kesselhaus, Förderbändern und Schornsteinen an der Wasserstraße.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Kraftwerk_Vogelsang"
+    },
+    {
+        "id": 73,
+        "name": "Botschaft von Sambia (ehem. DDR-Botschaft)",
+        "lat": 52.5737956,
+        "lon": 13.3812858,
+        "description": "Ehemaliges Botschaftsgebäude Sambias in Ost-Berlin, heute nur teilgenutzt.",
+        "wikipedia": null
+    },
+    {
+        "id": 74,
+        "name": "ICC Berlin",
+        "lat": 52.5047534,
+        "lon": 13.2805177,
+        "description": "Internationales Kongresszentrum der 1970er, seit Jahren geschlossen und Sanierungsfall.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Internationales_Congress_Centrum_Berlin"
+    },
+    {
+        "id": 75,
+        "name": "Banana-Bunker",
+        "lat": 52.523415,
+        "lon": 13.384026,
+        "description": "Kleiner Luftschutzbunker mit charakteristisch gebogener Form in der Berliner Innenstadt.",
+        "wikipedia": null
+    },
+    {
+        "id": 76,
+        "name": "Kabelwerk Köpenick",
+        "lat": 52.451375,
+        "lon": 13.5897,
+        "description": "Ehemaliges Kabelwerk an der Wuhle mit Backsteinhallen und brachliegenden Industrieflächen.",
+        "wikipedia": null
+    },
+    {
+        "id": 77,
+        "name": "Mitropa-Wäscherei Hohenschönhausen",
+        "lat": 52.5427,
+        "lon": 13.496971,
+        "description": "Ehemalige Großwäscherei der Mitropa in Alt-Hohenschönhausen mit leerstehendem Fabrikkomplex.",
+        "wikipedia": null
+    },
+    {
+        "id": 78,
+        "name": "Hubertusbad (Stadtbad Lichtenberg)",
+        "lat": 52.513222,
+        "lon": 13.493556,
+        "description": "Prächtiges Hallenbad der 1920er mit expressionistischer Architektur, seit Jahren außer Betrieb.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Hubertusbad"
+    },
+    {
+        "id": 79,
+        "name": "Verlassene U-Bahntunnel Schöneberg (U4-Vorratsbahnhof)",
+        "lat": 52.485,
+        "lon": 13.345,
+        "description": "Unbenutzte Tunnel- und Abstellanlagen der frühen Schöneberger U-Bahnlinie U4.",
+        "wikipedia": null
+    },
+    {
+        "id": 80,
+        "name": "Checkpoint Bravo / Dreilinden",
+        "lat": 52.4074167,
+        "lon": 13.1920556,
+        "description": "Ehemaliger Grenz- und Kontrollpunkt der Transitautobahn mit alter Trasse, Brücken und Rastanlage im Wald.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Checkpoint_Bravo"
+    },
+    {
+        "id": 81,
+        "name": "Fort Hahneberg",
+        "lat": 52.522057,
+        "lon": 13.138554,
+        "description": "Spätkaiserzeitliches Festungswerk in Spandau, teils verfallen, teils museal erschlossen.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Fort_Hahneberg"
+    },
+    {
+        "id": 82,
+        "name": "Bahnbetriebswerk Pankow-Heinersdorf",
+        "lat": 52.5777778,
+        "lon": 13.4302778,
+        "description": "Stillgelegtes Bahnbetriebswerk mit Rundlokschuppen, Drehscheibe und überwucherten Gleisanlagen.",
+        "wikipedia": null
+    },
+    {
+        "id": 83,
+        "name": "Flakturm Humboldthain",
+        "lat": 52.548889,
+        "lon": 13.378611,
+        "description": "Gesprengter Flakturm aus dem Zweiten Weltkrieg als monumentale Ruine im Volkspark Humboldthain.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Volkspark_Humboldthain"
+    },
+    {
+        "id": 84,
+        "name": "Reichsluftschutzschule Heckeshorn",
+        "lat": 52.4330561,
+        "lon": 13.1655561,
+        "description": "Ehemalige Luftschutzschule am Großen Wannsee, später Klinik Heckeshorn, mit Bunker- und Klinikarchitektur.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Hochbunker_Heckeshorn"
+    },
+    {
+        "id": 85,
+        "name": "Natur-Park Schöneberger Südgelände",
+        "lat": 52.463981,
+        "lon": 13.359557,
+        "description": "Ehemaliger Rangierbahnhof Tempelhof, heute Natur- und Kunstpark mit bewusst erhaltenen Gleis- und Lokresten.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Natur-Park_Sch%C3%B6neberger_S%C3%BCdgel%C3%A4nde"
+    },
+    {
+        "id": 86,
+        "name": "Keller der Königstadt-Brauerei",
+        "lat": 52.52981,
+        "lon": 13.412304,
+        "description": "Unterirdische Gewölbekeller der ehemaligen Königstadt-Brauerei mit teils rohem Industriecharakter.",
+        "wikipedia": null
+    },
+    {
+        "id": 87,
+        "name": "Wasserspeicher Prenzlauer Berg",
+        "lat": 52.534189,
+        "lon": 13.418561,
+        "description": "Ehemalige Wasserspeicher oberhalb des Wasserturms, heute teils als Klang- und Kunstraum genutzt.",
+        "wikipedia": null
+    },
+    {
+        "id": 88,
+        "name": "Alte Eisfabrik Köpenicker Straße",
+        "lat": 52.509444,
+        "lon": 13.426389,
+        "description": "Ehemalige Eisfabrik an der Spree mit markanten, dicht besprayten Backsteinruinen.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Eisfabrik_(Berlin-Mitte)"
+    },
+    {
+        "id": 89,
+        "name": "Freizeitbad BLUB (Berliner Luft- und Badeparadies)",
+        "lat": 52.457945,
+        "lon": 13.444473,
+        "description": "Ehemaliges Spaßbad in Neukölln, lange Ruine mit Brandspuren, inzwischen weitgehend abgerissen.",
+        "wikipedia": null
+    },
+    {
+        "id": 90,
+        "name": "Flugplatz Werneuchen",
+        "lat": 52.633,
+        "lon": 13.768,
+        "description": "Ehemaliger Militärflugplatz nordöstlich von Berlin mit zivil genutzten und brachliegenden Flächen.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Flugplatz_Werneuchen"
+    },
+    {
+        "id": 91,
+        "name": "Kraftwerk Vockerode",
+        "lat": 51.845429,
+        "lon": 12.358632,
+        "description": "Großes ehemaliges Braunkohlekraftwerk an der Elbe bei Dessau mit imposanten Turbinenhallen.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Kraftwerk_Vockerode"
+    },
+    {
+        "id": 92,
+        "name": "Bunkeranlage Fuchsbau (Zentraler Gefechtsstand 14)",
+        "lat": 52.3225,
+        "lon": 14.056667,
+        "description": "Unterirdischer Führungs- und Nachrichtenbunker der NVA bei Fürstenwalde, heute teils museal.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Zentraler_Gefechtsstand_14"
+    },
+    {
+        "id": 93,
+        "name": "Nähmaschinenwerk Wittenberge (Veritas-Werk)",
+        "lat": 52.991092,
+        "lon": 11.768369,
+        "description": "Großes Nähmaschinenwerk am Elbhafen in Wittenberge, mit leerstehenden Fabrikhallen und Uhrenturm.",
+        "wikipedia": "https://de.wikipedia.org/wiki/N%C3%A4hmaschinenwerk_Wittenberge"
+    },
+    {
+        "id": 94,
+        "name": "Gut Gentzrode bei Neuruppin",
+        "lat": 52.978575,
+        "lon": 12.795859,
+        "description": "Verfallende Gutsanlage im maurisch-orientalischen Stil zwischen Neuruppin und Tornowsee.",
+        "wikipedia": "https://de.wikipedia.org/wiki/Gentzrode"
+    },
+    {
+        "id": 95,
+        "name": "Ehemaliges Stasi-Gelände Massow",
+        "lat": 52.062778,
+        "lon": 13.622778,
+        "description": "Großes, abgeschirmtes Ex-Gelände des Wachregiments „Feliks Dzierzynski“ mit Kasernen- und Bunkerresten im Wald.",
+        "wikipedia": null
+    },
+    {
+        "id": 96,
+        "name": "Pionierkaserne Rathenow",
+        "lat": 52.62,
+        "lon": 12.355833,
+        "description": "Von Egon Eiermann entworfene Pionierkaserne mit halbkreisförmig angeordneten Gebäuden, seit 1990er weitgehend ungenutzt.",
+        "wikipedia": null
+    },
+    {
+        "id": 97,
+        "name": "Alter Real-Markt Brandenburg an der Havel",
+        "lat": 52.4075915,
+        "lon": 12.57722,
+        "description": "Ehemaliger großflächiger real,- Verbrauchermarkt an der Alten Potsdamer Straße mit brachliegendem Marktgebäude und Parkplatz.",
+        "wikipedia": null
+    }
+]
